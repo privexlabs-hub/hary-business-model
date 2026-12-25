@@ -25,6 +25,9 @@ Not a conventional agency website. Hary is a full business platform that lets th
   /legal                       # 4 requirement docs (ownership, data protection/NDPA, service agreement, SLA)
   /technical                   # Architecture, database schema, API docs, deployment, security, disaster recovery
   /product                     # PRD, user journeys, acceptance criteria, release roadmap
+  /ownership                   # Digital asset ownership, client/student onboarding,
+                               # infrastructure access, trust & recovery, audit framework,
+                               # provider management, asset pricing
 
 /app                           # Next.js 16 + TypeScript + Tailwind application
   /app                         # App Router pages (public site, service catalogue, pricing, education, community)
