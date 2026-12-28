@@ -60,7 +60,20 @@ Statuses: Lead → Qualified → Discovery → Estimating → Proposal → Contr
 
 Clients/students see progress via the client/student portal (milestones, approvals, documents, invoices, support tickets).
 
-## 5. Assumptions Requiring Validation
+## 5. Related SOPs
+
+| SOP | Document ID | Integration Point |
+|---|---|---|
+| Scope Management & Change Control | DOC-OPS-008 | Scope definition, change requests, scope freeze points |
+| Project Planning | DOC-OPS-009 | Project plan, milestones, acceptance criteria, resource allocation |
+| Maintenance SOP | DOC-OPS-002 | Post-go-live activities, support plans |
+| Client Handover | DOC-OPS-006 | Handover package, credential rotation, exit migration |
+| Digital Asset Ownership Model | DOC-OWN-001 | Asset ownership, delivery models |
+| Infrastructure Management Model | DOC-OWN-004 | Managed infrastructure (Model B) operations |
+| Handover Audience Matrix | DOC-OWN-005 | Audience-specific handover documentation |
+| Documentation Standards | DOC-OPS-010 | Document storage, naming, review, retention |
+
+## 6. Assumptions Requiring Validation
 
 - Paid discovery fee amount to be set by leadership
 - Warranty period length (suggested 90 days post-handover) to be confirmed

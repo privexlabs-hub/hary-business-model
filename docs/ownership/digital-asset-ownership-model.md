@@ -59,6 +59,8 @@ Hary sells code access in three ways. Access tier depends on what the customer p
 
 Never mix client-owned resources with company-owned resources without a written agreement specifying who pays, who controls credentials, and what happens at contract end.
 
+For full details on what Hary operates under Model B (provisioning, monitoring, patching, backups, DR, incident response, monthly reporting, exit migration), see **DOC-OWN-004 Infrastructure Management Model**.
+
 ## 5. Access Tiers for Developers
 
 | Tier | What They Can Do | Duration | Approval |
