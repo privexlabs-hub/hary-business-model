@@ -34,11 +34,11 @@ export default function ClientArchetypesPage() {
               "Motivation: Price, value-for-money, risk reduction",
               "Decision style: Comparative, cautious",
               "Risk: Can consume support time if boundaries unclear",
-              "Opportunity: Can graduate to Strategic Partner or Vision Owner",
+              "Opportunity: Can graduate to Elite or Signature Client",
             ],
           },
           {
-            name: "Internal Flag",
+            name: "White Glove",
             badge: "Tier 2 · Premium Pricing",
             desc: "Demanding, indecisive, impatient, overly critical. Nothing satisfies them. Internal name only — never disclosed to client. Boundaries are essential.",
             color: "text-hary-800 border-hary-300",
@@ -50,7 +50,7 @@ export default function ClientArchetypesPage() {
             ],
           },
           {
-            name: "Strategic Partner",
+            name: "Elite",
             badge: "Tier 3 · Premium",
             desc: "Done the research. Knows exactly how many pages, features, components. Appreciates expertise, expects strategic thinking and professionalism.",
             color: "text-hary-700 border-hary-200",
@@ -62,7 +62,7 @@ export default function ClientArchetypesPage() {
             ],
           },
           {
-            name: "Vision Owner",
+            name: "Signature Client",
             badge: "Tier 4 · VIP",
             desc: "Buys because of emotion and status. Wants personalised stuff, ease, exclusivity. White-glove service, custom branding, premium experiences.",
             color: "text-hary-900 border-hary-200",
@@ -97,9 +97,9 @@ export default function ClientArchetypesPage() {
             <tr>
               <th className="thead text-left">Signal</th>
               <th className="thead text-left">Value Builder</th>
-              <th className="thead text-left">Internal Flag</th>
-              <th className="thead text-left">Strategic Partner</th>
-              <th className="thead text-left">Vision Owner</th>
+              <th className="thead text-left">White Glove</th>
+              <th className="thead text-left">Elite</th>
+              <th className="thead text-left">Signature Client</th>
             </tr>
           </thead>
           <tbody>
@@ -150,9 +150,9 @@ export default function ClientArchetypesPage() {
             <tr>
               <th className="thead text-left">Rule</th>
               <th className="thead text-left">Value Builder</th>
-              <th className="thead text-left">Internal Flag</th>
-              <th className="thead text-left">Strategic Partner</th>
-              <th className="thead text-left">Vision Owner</th>
+              <th className="thead text-left">White Glove</th>
+              <th className="thead text-left">Elite</th>
+              <th className="thead text-left">Signature Client</th>
             </tr>
           </thead>
           <tbody>
@@ -209,7 +209,7 @@ export default function ClientArchetypesPage() {
           },
           {
             title: "Treat Them Big, They Feel Big",
-            "desc": "Vision Owner clients receive white-glove treatment from first contact. Quality attracts quality.",
+            "desc": "Signature clients receive white-glove treatment from first contact. Quality attracts quality.",
           },
         ].map((p, i) => (
           <div key={i} className="card p-6">

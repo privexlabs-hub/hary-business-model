@@ -23,7 +23,7 @@ Not every client is the same. Every client engages Hary with different expectati
 
 ## 2. The Four Client Archetypes
 
-### Archetype A: The Value Builder (formerly "Rising Star")
+### Archetype A: The Value Builder
 
 **Who they are:** Price-motivated clients who want maximum value at minimum cost. They ask "which one is the cheapest?" and "can I just do this one thing alone for now?" They are not trying to be difficult — they simply need clear boundaries and visible value for every naira spent.
 
@@ -38,18 +38,18 @@ Not every client is the same. Every client engages Hary with different expectati
 | Decision style | Comparative, cautious, needs proof before committing |
 | Communication | Frequent questions about cost, inclusions, upgrades |
 | Risk | Can consume disproportionate support time if boundaries are unclear |
-| Opportunity | Can graduate to Sophisticated or High-Ticket as their business grows |
+| Opportunity | Can graduate to Elite or Signature Client as their business grows |
 
 **How to manage:** Use the tiered pricing configurator. Every feature has a price. If they want more, they pay for it. Show them the upgrade path with concrete outcomes (what they could achieve, save, or do at the next tier). Never absorb scope into a lower tier. Never work without a deposit.
 
 ---
 
-### Archetype B: The Internal Flag (formerly "Difficult")
+### Archetype B: White Glove
 
 **Who they are:** Demanding, indecisive, impatient, overly critical clients. No matter what you do, they are not happy. They go extra mile for them, they do extra work, they are still not happy. They are having a bad day and trying to make your day worse.
 
-**Internal name:** Internal Flag  
-**Client-facing positioning:** Never disclosed. Internally flagged for structured handling, limited revisions, and premium pricing.
+**Internal name:** White Glove  
+**Client-facing positioning:** "White Glove" — positioned as premium, hands-on delivery with clear boundaries
 
 | Trait | Description |
 |---|---|
@@ -63,12 +63,12 @@ Not every client is the same. Every client engages Hary with different expectati
 
 ---
 
-### Archetype C: The Strategic Partner (formerly "Sophisticated")
+### Archetype C: Elite
 
 **Who they have done the research. They know the neighborhood, they know the system, they know a lot. They are very clear about how many pages, features, components, etc. They understand business, appreciate expertise, and expect strategic thinking, quality, and professionalism.
 
-**Internal name:** Strategic Partner  
-**Client-facing positioning:** Premium tier — positioned as bespoke, strategic, high-quality delivery
+**Internal name:** Elite  
+**Client-facing positioning:** "Elite" — positioned as premium, expert delivery for clients who know what they want
 
 | Trait | Description |
 |---|---|
@@ -82,12 +82,12 @@ Not every client is the same. Every client engages Hary with different expectati
 
 ---
 
-### Archetype D: The Vision Owner (formerly "High-Ticket")
+### Archetype D: Signature Client
 
 **Who they are:** Buy because of emotion and status. They want to spend money for fancy stuff, personalised stuff, ease, exclusivity. They want white-glove service, custom branding, premium experiences.
 
-**Internal name:** Vision Owner  
-**Client-facing positioning:** VIP tier — positioned as exclusive, personalised, premium delivery
+**Internal name:** Signature Client  
+**Client-facing positioning:** "Signature Client" — positioned as exclusive, premium, status-driven delivery
 
 | Trait | Description |
 |---|---|
@@ -103,7 +103,7 @@ Not every client is the same. Every client engages Hary with different expectati
 
 ## 3. Archetype Identification Matrix
 
-| Signal | Value Builder | Internal Flag | Strategic Partner | Vision Owner |
+| Signal | Value Builder | White Glove | Elite | Signature Client |
 |---|---|---|---|---|
 | First question | "How much?" / "What's the cheapest?" | "Why is it so expensive?" | "How many pages/features?" | "Can you customise this?" |
 | Budget discussion | Wants to minimise | Resists price | Expects to pay for quality | Willing to pay for exclusivity |
@@ -113,13 +113,13 @@ Not every client is the same. Every client engages Hary with different expectati
 | Referral potential | Moderate | Low | High | Very High |
 | Upgrade path | Clear tier upgrades | N/A — manage boundaries | Expansion projects | VIP add-ons |
 
-**How to identify at first contact:** Listen to their first three questions. If the first is about price → Value Builder. If they challenge every price → Internal Flag. If they specify features/pages/components → Strategic Partner. If they ask about customisation and exclusivity → Vision Owner.
+**How to identify at first contact:** Listen to their first three questions. If the first is about price → Value Builder. If they challenge every price → White Glove. If they specify features/pages/components → Elite. If they ask about customisation and exclusivity → Signature Client.
 
 ---
 
 ## 4. Engagement Rules by Archetype
 
-| Rule | Value Builder | Internal Flag | Strategic Partner | Vision Owner |
+| Rule | Value Builder | White Glove | Elite | Signature Client |
 |---|---|---|---|---|
 | Deposit required | Yes (full % before start) | Yes (higher %) | Yes (standard %) | Yes (premium %) |
 | Revisions included | 1 round | 1 round, then paid | 2 rounds | Unlimited within scope |
@@ -149,7 +149,7 @@ Regardless of archetype, every client receives:
 
 ## 6. Assumptions Requiring Validation
 
-- Internal Flag surcharge percentage to be set by leadership
-- Vision Owner premium multiplier to be set by leadership
+- White Glove surcharge percentage to be set by leadership
+- Signature Client premium multiplier to be set by leadership
 - Value Builder upgrade path pricing to be confirmed per tier
 - Emergency response SLA tiers to be defined

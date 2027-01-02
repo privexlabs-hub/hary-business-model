@@ -42,7 +42,7 @@ A client is flagged for firing when they meet one or more of the following:
 
 ### Step 2: Warning (Optional, Day 4)
 
-For non-toxic but problematic clients (Internal Flag behavior without code of conduct violation), send a formal warning:
+For non-toxic but problematic clients (White Glove behavior without code of conduct violation), send a formal warning:
 
 > "We've observed [specific issues]. To continue working together, we require [specific changes: paid revisions, scheduled meetings only, deposit for all changes]. If these are not met within 7 days, we will terminate the engagement per our exit policy."
 
@@ -69,7 +69,7 @@ Send formal termination notice:
 ### Step 5: Team Debrief
 
 - PM logs the termination reason and lessons learned
-- Client archetype is updated (Internal Flag if applicable)
+- Client archetype is updated (White Glove if applicable)
 - Team is informed so no one re-engages without leadership approval
 
 ---
@@ -81,9 +81,9 @@ Some clients are difficult but salvageable. Apply management instead of firing:
 | Situation | Action |
 |---|---|
 | Value Builder asking for discounts | Show upgrade path, hold pricing line |
-| Internal Flag requesting unlimited revisions | Apply paid revision limits, scheduled meetings only |
-| Strategic Partner with high expectations | Assign senior lead, formal acceptance criteria |
-| Vision Owner with changing preferences | Premium pricing, concierge contact, fast-track delivery |
+| White Glove requesting unlimited revisions | Apply paid revision limits, scheduled meetings only |
+| Elite with high expectations | Assign senior lead, formal acceptance criteria |
+| Signature Client with changing preferences | Premium pricing, concierge contact, fast-track delivery |
 
 **Internal rule:** Fire when the cost of serving exceeds the revenue by more than 2x, or when team mental health is at risk. Manage when the client pays well and just needs boundaries.
 
@@ -112,7 +112,7 @@ Firing a client is easier when you have a pipeline. Hary maintains constant lead
 | Source | Method | Owner | Frequency |
 |---|---|---|---|
 | Pricing configurator | Website visitors configure and enquire | Marketing | Continuous |
-| Referrals | Satisfied Strategic Partners and Vision Owners | Sales | Ongoing |
+| Referrals | Satisfied Elite and Signature Clients | Sales | Ongoing |
 | Outbound outreach | Targeted LinkedIn/email to Nigerian/African businesses | Sales | Weekly |
 | Content marketing | Blog, case studies, social proof | Marketing | Weekly |
 | Partnerships | Agencies, freelancers who refer overflow | BD | Monthly |
@@ -128,7 +128,7 @@ All client meetings are booked through a central calendar system. No ad-hoc call
 | Meeting Type | Duration | Price | Who Can Book | Booking Lead Time |
 |---|---|---|---|---|
 | Discovery call | 30 min | Paid | Any client | 24 hours |
-| Paid discovery | 2 hours | Paid | Value Builder, Strategic Partner | 48 hours |
+| Paid discovery | 2 hours | Paid | Value Builder, Elite | 48 hours |
 | Consultancy | 1 hour | Paid | All archetypes | 24 hours |
 | Audit debrief | 1 hour | Paid | All archetypes | 48 hours |
 | Project kickoff | 1 hour | Included | Signed clients | 24 hours |
@@ -138,8 +138,8 @@ All client meetings are booked through a central calendar system. No ad-hoc call
 
 **Calendar rules:**
 - All meetings booked via scheduling link — no back-and-forth emails
-- Internal Flag clients: async-first, meetings only if paid expedited
-- Vision Owner clients: priority booking, flexible rescheduling
+- White Glove clients: async-first, meetings only if paid expedited
+- Signature Client: priority booking, flexible rescheduling
 - No meetings outside business hours unless paid emergency rate
 - Blocker resolution: emergency call booked within 4 hours for retainer clients
 
@@ -158,7 +158,7 @@ Every client engagement has a pipeline record that any team member can pick up:
 | Next action item | What happens next, who owns it, due date | Project board |
 | Access inventory | All accounts, credentials, secrets | DOC-OWN-006 |
 | Handover package status | Draft, ready, delivered | PM |
-| Archetype-specific notes | Value Builder upgrade path, Internal Flag boundaries | CRM |
+| Archetype-specific notes | Value Builder upgrade path, White Glove boundaries | CRM |
 | Blockers | What's blocking progress, how to unblock | Project board |
 | Resources | Designs, docs, repo links, credentials | Shared drive |
 
@@ -186,5 +186,5 @@ Every client engagement has a pipeline record that any team member can pick up:
 
 - Termination notice period to be confirmed in contract
 - Payment overdue threshold (suggested 14 days) to be confirmed
-- Internal Flag surcharge to be confirmed by leadership
+- White Glove surcharge to be confirmed by leadership
 - Pipeline minimum (suggested 5 qualified leads) to be confirmed

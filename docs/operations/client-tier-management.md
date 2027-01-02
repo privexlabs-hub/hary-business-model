@@ -21,9 +21,9 @@ Not all clients deserve the same treatment. Hary rewards clients who are easy to
 | Tier | Archetype | Internal Name | Client-Facing Name | Treatment Level |
 |---|---|---|---|---|
 | Tier 1 | Value Builder | Value Builder | Starter / Growth | Standard, clear boundaries |
-| Tier 2 | Internal Flag | Internal Flag | — | Premium pricing, rigid boundaries |
-| Tier 3 | Strategic Partner | Strategic Partner | Premium | Senior team, strategic delivery |
-| Tier 4 | Vision Owner | Vision Owner | VIP | White-glove, concierge, exclusive |
+| Tier 2 | White Glove | White Glove | — | Premium pricing, rigid boundaries |
+| Tier 3 | Elite | Elite | Premium | Senior team, strategic delivery |
+| Tier 4 | Signature Client | Signature Client | Signature | Exclusive, concierge, premium |
 
 ---
 
@@ -37,11 +37,11 @@ Assigned at first contact based on the Archetype Identification Matrix (DOC-OPS-
 
 | From | To | Trigger |
 |---|---|---|
-| Value Builder | Strategic Partner | Client upgrades tier, shows sophistication, pays on time consistently |
-| Value Builder | Vision Owner | Client requests premium features, personalisation, VIP treatment |
-| Strategic Partner | Value Builder | Client downgrades scope, requests budget tier |
-| Any tier | Internal Flag | Code of conduct violation, chronic non-payment, scope abuse |
-| Internal Flag | Any tier | Rare — only after 6 months of clean behavior and leadership approval |
+| Value Builder | Elite | Client upgrades tier, shows sophistication, pays on time consistently |
+| Value Builder | Signature Client | Client requests premium features, personalisation, exclusive treatment |
+| Elite | Value Builder | Client downgrades scope, requests budget tier |
+| Any tier | White Glove | Code of conduct violation, chronic non-payment, scope abuse |
+| White Glove | Any tier | Rare — only after 6 months of clean behavior and leadership approval |
 
 **Internal rule:** Tier changes require PM recommendation and leadership approval. Clients are never told their internal tier name.
 
@@ -65,7 +65,7 @@ Assigned at first contact based on the Archetype Identification Matrix (DOC-OPS-
 
 **Client-facing message:** "You're on the Starter plan. Here's exactly what you get. When you're ready for more, here's what the next tier gives you. No hidden costs, no pressure."
 
-### Tier 2: Internal Flag
+### Tier 2: White Glove
 
 **Philosophy:** Contain the cost of serving. Everything is priced. Rigid boundaries. No mental bandwidth consumption.
 
@@ -80,9 +80,9 @@ Assigned at first contact based on the Archetype Identification Matrix (DOC-OPS-
 | Scope changes | Priced + 25% surcharge |
 | Exit | Immediate termination possible for violations |
 
-**Client-facing message:** Never disclosed as "Internal Flag." Client hears: "Here's your project scope and pricing. One revision round is included. Additional revisions are priced per round. All meetings are scheduled in advance."
+**Client-facing message:** Never disclosed as "White Glove." Client hears: "Here's your project scope and pricing. One revision round is included. Additional revisions are priced per round. All meetings are scheduled in advance."
 
-### Tier 3: Strategic Partner
+### Tier 3: Elite
 
 **Philosophy:** Listen deeply. Deliver strategic thinking, not just execution. Respect their research.
 
@@ -99,7 +99,7 @@ Assigned at first contact based on the Archetype Identification Matrix (DOC-OPS-
 
 **Client-facing message:** "Here's our proposal based on your research and requirements. The pricing reflects the strategic thinking, quality, and professionalism you're looking for."
 
-### Tier 4: Vision Owner
+### Tier 4: Signature Client
 
 **Philosophy:** Treat them big — they feel big. Treat them special — they spend. White-glove service.
 
@@ -136,7 +136,7 @@ Clients who are easy to work with receive automatic benefits:
 
 ## 6. Boundaries for Difficult Clients
 
-Internal Flag clients (and any client showing difficult behavior) get:
+White Glove clients (and any client showing difficult behavior) get:
 
 | Boundary | Implementation |
 |---|---|
@@ -155,8 +155,8 @@ A Value Builder who pays on time, respects boundaries, and grows their business 
 
 1. **Month 1–3:** Value Builder on Starter plan
 2. **Month 4–6:** Value Builder on Growth plan, on-time payments
-3. **Month 7–12:** Eligible for Strategic Partner tier on expansion project
-4. **Year 2+:** Eligible for Vision Owner tier on premium projects
+3. **Month 7–12:** Eligible for Elite tier on expansion project
+4. **Year 2+:** Eligible for Signature Client tier on premium projects
 
 **Internal rule:** Tier upgrades are offered, never forced. The client chooses when they're ready.
 
@@ -168,15 +168,15 @@ A Value Builder who pays on time, respects boundaries, and grows their business 
 
 > "You're getting great value from your Starter plan. If you're ready for more — [specific upgrade benefits] — the Growth plan is available for ₦Y more per month. No pressure, just an option when you're ready."
 
-### Internal Flag — Boundary reminder
+### White Glove — Boundary reminder
 
 > "Here's your project scope and pricing. One revision round is included. Additional revisions are ₦Z per round. Change requests are priced and approved in writing before work begins. All meetings are scheduled in advance."
 
-### Strategic Partner — Project kickoff
+### Elite — Project kickoff
 
 > "Here's our proposal based on your research and requirements. The pricing reflects the strategic thinking, quality, and professionalism you're looking for. Two revision rounds are included. Additional scope is priced per item."
 
-### Vision Owner — VIP welcome
+### Signature Client — Signature welcome
 
 > "Welcome to your VIP package. You have a dedicated concierge contact, fast-track scheduling, and personalised delivery. We'll make this effortless for you."
 

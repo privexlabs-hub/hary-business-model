@@ -66,7 +66,7 @@ Clear, public, itemised pricing. Every feature has a cost. Upgrade path shows co
 
 **Value Builder messaging:** "Here's exactly what you get for ₦X. If you want more pages, more features, or faster support, here's what the next tier costs and what you gain." Never make them feel bad for choosing Starter — make them feel smart for starting where they are.
 
-### Internal Flag — Premium Pricing with Rigid Boundaries
+### White Glove — Premium Pricing with Rigid Boundaries
 
 Higher base price. Limited revisions. Paid expedited responses. Change requests carry a surcharge.
 
@@ -78,7 +78,7 @@ Higher base price. Limited revisions. Paid expedited responses. Change requests 
 | Emergency response | 2x standard rate | 4 business hour SLA |
 | Meeting policy | Scheduled only | No ad-hoc calls |
 
-### Strategic Partner — Premium Quality Pricing
+### Elite — Premium Quality Pricing
 
 Market-rate pricing for quality delivery. No discounting to win them.
 
@@ -90,7 +90,7 @@ Market-rate pricing for quality delivery. No discounting to win them.
 | Emergency response | Included in retainer | If on maintenance |
 | Meeting policy | Scheduled, respectful | Senior team assigned |
 
-### Vision Owner — VIP Premium Pricing
+### Signature Client — Premium Pricing
 
 Premium multiplier. White-glove service. Personalised delivery.
 
@@ -173,15 +173,15 @@ Value Builder clients should never feel they made a bad choice. Every tier page 
 
 > "Here's your Starter plan. For ₦X, you get 5 pages, basic SEO, and one revision round. Everything is itemised — you see exactly what you're paying for. If you need more pages, faster support, or additional features, the Growth plan adds those for ₦Y more per month. You can upgrade any time. There are no hidden costs."
 
-### To an Internal Flag client
+### To a White Glove client
 
 > "Here's your project scope and pricing. One revision round is included. Additional revisions are ₦Z per round. Change requests are priced and approved in writing before work begins. All meetings are scheduled in advance. This keeps the project on track and protects your budget."
 
-### To a Strategic Partner client
+### To an Elite client
 
 > "Here's our proposal based on your research and requirements. The pricing reflects the strategic thinking, quality, and professionalism you're looking for. Two revision rounds are included. Additional scope is priced per item. We assign a senior lead to your project."
 
-### To a Vision Owner client
+### To a Signature Client
 
 > "This is your VIP package. Personalised, white-glove delivery with a dedicated concierge contact. Fast-track scheduling. Unlimited revisions within scope. The pricing reflects the exclusivity and ease you're investing in."
 
@@ -189,7 +189,7 @@ Value Builder clients should never feel they made a bad choice. Every tier page 
 
 ## 9. Assumptions Requiring Validation
 
-- Premium multipliers for Internal Flag (2x), Strategic Partner (market rate), Vision Owner (3x+) to be confirmed
+- Premium multipliers for White Glove (2x), Elite (market rate), Signature Client (3x+) to be confirmed
 - Revision surcharge percentages to be confirmed
 - Emergency SLA rates to be defined
 - Audit fee schedule to be published in pricing engine
