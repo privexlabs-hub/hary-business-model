@@ -70,6 +70,8 @@ Clients/students see progress via the client/student portal (milestones, approva
 | Client Handover | DOC-OPS-006 | Handover package, credential rotation, exit migration |
 | Digital Asset Ownership Model | DOC-OWN-001 | Asset ownership, delivery models |
 | Infrastructure Management Model | DOC-OWN-004 | Managed infrastructure (Model B) operations |
+| SLA Framework (SLI/SLO/SLA) | DOC-OPS-018 | Service level indicators, objectives, agreements per pipeline stage |
+| SLA Matrix | DOC-OPS-019 | Metrics by project type and client tier |
 | Handover Audience Matrix | DOC-OWN-005 | Audience-specific handover documentation |
 | Documentation Standards | DOC-OPS-010 | Document storage, naming, review, retention |
 
