@@ -247,13 +247,13 @@ export default function SLAFrameworkPage() {
           <tbody>
             <tr className="border-b border-hary-100">
               <td className="py-2 font-medium text-hary-900">Uptime</td>
-              <td className="py-2 text-hary-700">< 99.5% monthly</td>
+              <td className="py-2 text-hary-700">{'< 99.5% monthly'}</td>
               <td className="py-2 text-hary-700">5% of monthly fee</td>
               <td className="py-2 text-hary-700">Yes</td>
             </tr>
             <tr className="border-b border-hary-100">
               <td className="py-2 font-medium text-hary-900">Response</td>
-              <td className="py-2 text-hary-700">> 4 business hours</td>
+              <td className="py-2 text-hary-700">{'> 4 business hours'}</td>
               <td className="py-2 text-hary-700">10% of monthly fee</td>
               <td className="py-2 text-hary-700">Yes</td>
             </tr>
