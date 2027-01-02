@@ -165,7 +165,10 @@ Specialist engineering division. See model-engineering.md.
 23. API hosting (SVC-INF-023)
 
 ### Category G — Education, Training & Community (SVC-EDU-*)
-NEW — Hary's education division
+
+NEW — Hary's education division. Commercial, billable training services.
+
+Akash in Africa is Hary's separate community and teaching arm — non-commercial, free for learners. See `/docs/community/akash-in-africa.md`.
 
 1. Introductory workshop (1 day) (SVC-EDU-001)
 2. Short course (4 weeks) (SVC-EDU-002)

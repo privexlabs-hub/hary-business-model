@@ -9,6 +9,19 @@ export default function CommunityPage() {
         description="Join a practitioner network with mentorship, events, kit discounts and job board access."
       />
 
+      <div className="card p-7 mb-8 border-2 border-accent/20 bg-accent-light/50 rounded-2xl">
+        <h3 className="heading-md mb-3">Akash in Africa — Community Teaching Arm</h3>
+        <p className="text-hary-700 text-sm leading-relaxed mb-4">
+          Hary's passion project for teaching quantum computing and blockchain across Africa. Free cohorts, mentorship, learning space, and internet access. Started in 2024. Events at Unilag, YABATECH, and FUTVS Yaba.
+        </p>
+        <Link
+          href="/community/akash"
+          className="inline-flex items-center gap-2 text-accent font-medium hover:text-accent-dark"
+        >
+          Explore Akash in Africa →
+        </Link>
+      </div>
+
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-20 lg:mb-28">
         {[
           {

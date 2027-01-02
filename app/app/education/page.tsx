@@ -63,6 +63,16 @@ export default function EducationPage() {
           </div>
         </div>
       </div>
+
+      <div className="card p-8 mt-20 lg:mt-28 border-2 border-accent/20 bg-accent-light/50 rounded-2xl">
+        <h2 className="heading-lg mb-4">Akash in Africa — Community Teaching</h2>
+        <p className="text-hary-700 leading-relaxed mb-6">
+          Separate from our commercial education programs, Akash in Africa is Hary's passion project for teaching quantum computing and blockchain across Africa. Free cohorts, mentorship, learning space, and internet access. Started in 2024. Events at Unilag, YABATECH, and FUTVS Yaba.
+        </p>
+        <Link href="/community/akash" className="inline-flex items-center gap-2 text-accent font-medium hover:text-accent-dark">
+          Explore Akash in Africa →
+        </Link>
+      </div>
     </div>
   );
 }

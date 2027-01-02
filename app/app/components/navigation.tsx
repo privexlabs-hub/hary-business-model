@@ -13,6 +13,7 @@ export function Navigation() {
     { name: "AI Engineering", href: "/ai-engineering" },
     { name: "Education", href: "/education" },
     { name: "Community", href: "/community" },
+    { name: "Akash in Africa", href: "/community/akash" },
     { name: "Pricing", href: "/pricing" },
     { name: "How We Work", href: "/how-we-work" },
     { name: "Portfolio", href: "/portfolio" },
@@ -116,6 +117,7 @@ export function Footer() {
               <li><a href="/education" className="hover:text-accent transition-colors">Workshops & Masterclasses</a></li>
               <li><a href="/education" className="hover:text-accent transition-colors">Corporate Training</a></li>
               <li><a href="/education" className="hover:text-accent transition-colors">Kits & Resources</a></li>
+              <li><a href="/community/akash" className="hover:text-accent transition-colors">Akash in Africa (Community)</a></li>
             </ul>
           </div>
           <div>

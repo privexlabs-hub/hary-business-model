@@ -11,6 +11,8 @@
 
 **Everything one can build can be taught.** Every service Hary delivers (website, custom software, AI, automation, infrastructure) maps to a teachable curriculum. Training is not an afterthought — it is a core revenue division.
 
+**Akash in Africa — Separate Community Arm:** Akash in Africa is Hary's non-commercial community and teaching arm for quantum computing and blockchain across Africa. It is free for learners and separate from this commercial education division. See `docs/community/akash-in-africa.md`.
+
 ## Education Delivery Formats
 
 | Format | Duration | Best for | Price range (NGN, estimate) |
